@@ -1,0 +1,1 @@
+(function(d){var h=d.documentElement;h.classList.remove('no-js');h.classList.add('js');try{if(!sessionStorage.getItem('pzb.seen')&&d.currentScript&&location.pathname==="/periza-atelier-concept-b/"){h.classList.add('is-first')}}catch(e){}if(matchMedia('(prefers-reduced-motion: reduce)').matches)h.classList.add('rm')})(document);

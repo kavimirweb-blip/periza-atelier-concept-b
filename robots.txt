@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /periza-atelier-concept-b/admin/
+Disallow: /periza-atelier-concept-b/cart/
+Disallow: /periza-atelier-concept-b/checkout/
+Disallow: /periza-atelier-concept-b/account/
+Disallow: /periza-atelier-concept-b/order/
+Sitemap: https://kavimirweb-blip.github.io/periza-atelier-concept-b/sitemap.xml
